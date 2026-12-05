@@ -37,7 +37,7 @@
 
 ### Selected projects
 
-- [Velatura](https://github.com/pxotitas/velatura) — a desktop shell built around a clean, modern workflow.
+- [Octopus](https://github.com/pxotitas/octopus) — a cozy m3 shell niri-thought.
 - [Chloe's Design Hub](https://github.com/pxotitas/chloe-s-design-hub) — my open-source design workspace.
 - [BrainShake](https://github.com/pxotitas/BrainShake) — experiments and ideas in progress.
 
