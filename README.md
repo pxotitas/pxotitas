@@ -56,6 +56,4 @@ i build mods, tools and little projects at **[EdonMe Studios](https://edonme.dev
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pxotitas&theme=apprentice" alt="github statistics" />
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pxotitas&theme=apprentice" alt="most used languages" />
 
-<sub>powered by curiosity, too many tabs and late-night ideas.</sub>
-
 </div>
