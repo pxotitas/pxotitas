@@ -14,14 +14,6 @@ i build mods, tools and little projects at **[EdonMe Studios](https://edonme.dev
 
 <br>
 
-### the spread
-
-  <a href="https://github.com/pxotitas/BrainShake"><img width="32%" src="assets/card-brainshake.webp" alt="brainshake, an open source whiteboard with no sign-up" /></a>
-  <a href="https://github.com/pxotitas/chloe-s-design-hub"><img width="32%" src="assets/card-design-hub.webp" alt="design hub, small design tools in one place" /></a>
-  <a href="https://github.com/pxotitas/octopus"><img width="32%" src="assets/card-octopus.webp" alt="octopus, a cozy material 3 shell for niri" /></a>
-
-<br>
-
 ### what i work with
 
   <img src="https://img.shields.io/badge/html-0d0b10?style=flat-square&logo=html5&logoColor=dcb04d" alt="html" />
