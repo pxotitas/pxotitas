@@ -1,4 +1,4 @@
-<img width="100%" src="assets/priestess-banner.svg" alt="chloe, ii, the high priestess" />
+<img width="100%" src="assets/priestess-banner.webp" alt="chloe, ii, the high priestess" />
 
 <div align="center">
 
@@ -16,9 +16,9 @@ i build mods, tools and little projects at **[EdonMe Studios](https://edonme.dev
 
 ### the spread
 
-  <a href="https://github.com/pxotitas/BrainShake"><img width="32%" src="assets/card-brainshake.svg" alt="brainshake, an open source whiteboard with no sign-up" /></a>
-  <a href="https://github.com/pxotitas/chloe-s-design-hub"><img width="32%" src="assets/card-design-hub.svg" alt="design hub, small design tools in one place" /></a>
-  <a href="https://github.com/pxotitas/octopus"><img width="32%" src="assets/card-octopus.svg" alt="octopus, a cozy material 3 shell for niri" /></a>
+  <a href="https://github.com/pxotitas/BrainShake"><img width="32%" src="assets/card-brainshake.webp" alt="brainshake, an open source whiteboard with no sign-up" /></a>
+  <a href="https://github.com/pxotitas/chloe-s-design-hub"><img width="32%" src="assets/card-design-hub.webp" alt="design hub, small design tools in one place" /></a>
+  <a href="https://github.com/pxotitas/octopus"><img width="32%" src="assets/card-octopus.webp" alt="octopus, a cozy material 3 shell for niri" /></a>
 
 <br>
 
