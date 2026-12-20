@@ -1,4 +1,3 @@
-<img width="100%" src="assets/priestess-banner.webp" alt="chloe, ii, the high priestess" />
 
 <div align="center">
 
